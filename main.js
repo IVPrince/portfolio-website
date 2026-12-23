@@ -124,7 +124,7 @@
   const lbImg = lb && $('img', lb), lbCap = lb && $('.lb__cap', lb);
   let lbFrom = null, lbTapped = false;
   const openLb = (img, from) => {
-    lbImg.src = img.currentSrc || img.src;
+    lbImg.src = img.src; // always the full-size file, even when the page shows the small copy
     lbImg.alt = img.alt;
     const proj = from.closest('.proj');
     const name = proj ? $('.ph', proj).textContent : '';
